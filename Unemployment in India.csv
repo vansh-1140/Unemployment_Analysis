@@ -1,0 +1,13 @@
+Region,Date,Estimated Unemployment Rate (%),Estimated Employed,Estimated Labour Participation Rate (%)
+Delhi,2020-01,5.56,1200000,40.2
+Delhi,2020-02,5.89,1210000,40.5
+Delhi,2020-03,7.12,1180000,39.8
+Mumbai,2020-01,4.98,1500000,41.0
+Mumbai,2020-02,5.21,1490000,40.9
+Mumbai,2020-03,6.43,1470000,40.3
+Bengaluru,2020-01,3.88,1350000,42.1
+Bengaluru,2020-02,4.02,1340000,41.8
+Bengaluru,2020-03,5.05,1320000,41.4
+Chennai,2020-01,4.35,1280000,39.9
+Chennai,2020-02,4.69,1270000,39.7
+Chennai,2020-03,5.81,1250000,39.3
